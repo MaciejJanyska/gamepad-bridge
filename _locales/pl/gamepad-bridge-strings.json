@@ -1,0 +1,20 @@
+{
+  "GamepadAxis.X|block": "X",
+  "GamepadAxis.Y|block": "Y",
+  "GamepadButtonEvent.Pressed|block": "wciśnięty",
+  "GamepadButtonEvent.Released|block": "puszczony",
+  "GamepadSide.Left|block": "lewy",
+  "GamepadSide.Right|block": "prawy",
+  "gamepad.isConnected|block": "pad połączony?",
+  "gamepad.isPressed|block": "przycisk $button wciśnięty",
+  "gamepad.onButton|block": "gdy przycisk $button $event",
+  "gamepad.onConnected|block": "gdy pad połączony",
+  "gamepad.onDisconnected|block": "gdy pad rozłączony",
+  "gamepad.stick|block": "drążek $side oś $axis",
+  "gamepad.trigger|block": "spust $side",
+  "gamepad|block": "Pad",
+  "{id:category}Gamepad": "Pad",
+  "{id:group}Buttons": "Przyciski",
+  "{id:group}Connection": "Połączenie",
+  "{id:group}Sticks and triggers": "Drążki i spusty"
+}

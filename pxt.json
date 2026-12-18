@@ -1,0 +1,24 @@
+{
+    "name": "gamepad-bridge",
+    "version": "0.1.0",
+    "description": "Read an Xbox gamepad sent to the micro:bit over Bluetooth by the gamepad-bridge web app",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "bluetooth": "*"
+    },
+    "files": [
+        "README.md",
+        "gamepad.ts",
+        "_locales/pl/gamepad-bridge-strings.json",
+        "_locales/pl/gamepad-bridge-jsdoc-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}

@@ -1,0 +1,16 @@
+{
+  "gamepad": "Pad Xbox odbierany przez Bluetooth",
+  "gamepad.isConnected": "Sprawdza, czy pad wysyła dane.",
+  "gamepad.isPressed": "Sprawdza, czy przycisk pada jest teraz wciśnięty.",
+  "gamepad.isPressed|param|button": "przycisk",
+  "gamepad.onButton": "Uruchamia kod, gdy przycisk pada zostanie wciśnięty lub puszczony.",
+  "gamepad.onButton|param|button": "przycisk",
+  "gamepad.onButton|param|event": "wciśnięty lub puszczony",
+  "gamepad.onConnected": "Uruchamia kod, gdy pad zaczyna wysyłać dane.",
+  "gamepad.onDisconnected": "Uruchamia kod, gdy pad przestaje wysyłać dane. Tutaj zatrzymaj pojazd.",
+  "gamepad.stick": "Wychylenie drążka od -100 do 100. W prawo i w górę wartości są dodatnie, 0 to środek.",
+  "gamepad.stick|param|axis": "X lub Y",
+  "gamepad.stick|param|side": "lewy lub prawy drążek",
+  "gamepad.trigger": "Wciśnięcie spustu od 0 (puszczony) do 100 (wciśnięty do końca).",
+  "gamepad.trigger|param|side": "lewy lub prawy spust"
+}
