@@ -7,7 +7,7 @@ Bloczki MakeCode do pada Xbox. Pad jest połączony z komputerem, a aplikacja ga
 ## Requirements / Wymagania
 
 - micro:bit V2
-- **Project settings → No Pairing Required** / **Ustawienia projektu → No Pairing Required**
+- no other pairing mode in the project settings: this extension turns on **No Pairing Required**, so anyone in Bluetooth range can connect / bez innego trybu parowania w ustawieniach projektu: rozszerzenie samo włącza **No Pairing Required**, więc z micro:bitem może połączyć się każdy w zasięgu
 - no `radio` blocks, they do not work together with Bluetooth / bez bloczków `radio`, nie działają razem z Bluetooth
 
 ## Example / Przykład
